@@ -1,0 +1,2 @@
+# SchoolScheduleWidget
+Расписание уроков
